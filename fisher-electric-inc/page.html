@@ -146,16 +146,24 @@ footer{background:var(--cobalt);color:var(--breaker);padding:28px var(--pad);dis
   .bar .btn-dir:hover{background:var(--breaker);color:var(--night)}
 }
 @media (max-width:640px){
-  .steps-photo{height:92vw}
+  .panel{padding-top:52px}
+  .stage{height:30vh;height:30svh}
+  .circuits{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .circuits li:nth-child(-n+2){border-top:0}
+  .circuits li:nth-child(odd){border-right:2px solid var(--night)}
+  .circuits li .circuit,.circuits li:nth-child(even) .circuit{flex-flow:row wrap;align-content:flex-start;gap:12px 10px;min-height:128px;padding:14px 14px 18px;font-size:24px;line-height:1.05;scroll-margin-top:34svh;touch-action:manipulation}
+  .circuits li:nth-child(odd) .circuit{padding-left:var(--pad)}
+  .circuits li:nth-child(even) .circuit{padding-right:var(--pad)}
+  .circuits .num{flex:1;font-size:32px;line-height:1}
+  .circuits .name{order:3;flex:0 0 100%}
+  .steps-photo{height:70vw}
   .steps-photo img{object-position:82% 50%}
-  .steps h2{position:static;width:auto;color:var(--breaker);font-size:21vw;line-height:.86;padding:28px var(--pad) 0}
+  .steps h2{position:static;width:auto;color:var(--breaker);font-size:18vw;line-height:.9;padding:28px var(--pad) 0}
   .stairs{grid-template-columns:1fr;gap:0;padding:28px 0 0}
   .stairs li,.stairs li:first-child{position:relative;padding:18px var(--pad) 18px calc(var(--pad) + 62px)}
   .stairs strong{font-size:34px;margin-bottom:6px}
   .stairs .n{position:absolute;left:var(--pad);top:14px;font-size:64px;line-height:.9}
-  .number{font-size:47vw;line-height:.84;margin:22px 0 30px}
-  .number span{display:block}
-  .number i{display:none}
+  .number{font-size:16.8vw;line-height:1;margin:12px 0 22px}
   .office .btn-dir{width:100%}
 }
 .number i{font-style:normal}
